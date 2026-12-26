@@ -22,24 +22,24 @@
     <td width="33%" valign="top">
       <h3>🧠 <a href="https://github.com/amrasmar27/brain-tumor-mri-classification">Brain Tumor MRI Classification</a></h3>
       <p>Deep learning model that sorts brain MRI scans into four classes: glioma, meningioma, pituitary tumor or no tumor.</p>
-      <img src="https://img.shields.io/badge/Python-2f5d6b?style=flat-square&logo=python&logoColor=white" alt="python"/>
+      <img src="https://img.shields.io/badge/Python-5a3a24?style=flat-square&logo=python&logoColor=white" alt="python"/>
       <img src="https://img.shields.io/badge/Jupyter-4b6474?style=flat-square&logo=jupyter&logoColor=white" alt="jupyter"/>
     </td>
     <td width="33%" valign="top">
       <h3>💬 <a href="https://github.com/amrasmar27/customer-support-reply-evaluator">Support Reply Evaluator</a></h3>
       <p>Rates customer support replies with instruction-tuned transformers and LoRA fine-tuning.</p>
-      <img src="https://img.shields.io/badge/Python-2f5d6b?style=flat-square&logo=python&logoColor=white" alt="python"/>
-      <img src="https://img.shields.io/badge/Transformers-8a6f4d?style=flat-square&logo=huggingface&logoColor=white" alt="transformers"/>
-      <img src="https://img.shields.io/badge/LoRA-8a6f4d?style=flat-square&logo=databricks&logoColor=white" alt="lora"/>
+      <img src="https://img.shields.io/badge/Python-5a3a24?style=flat-square&logo=python&logoColor=white" alt="python"/>
+      <img src="https://img.shields.io/badge/Transformers-8a5a33?style=flat-square&logo=huggingface&logoColor=white" alt="transformers"/>
+      <img src="https://img.shields.io/badge/LoRA-8a5a33?style=flat-square&logo=databricks&logoColor=white" alt="lora"/>
     </td>
     <td width="33%" valign="top">
       <h3>📚 <a href="https://github.com/amrasmar27/academic-research-intelligence-platform">ArXivPulse — Research Intelligence</a></h3>
       <p>Big data and information retrieval platform over 3.2M arXiv papers: Spark analytics, Kafka streaming, Elasticsearch BM25 search, similar-paper discovery (MinHash + LSH) and a Streamlit dashboard.</p>
-      <img src="https://img.shields.io/badge/Scala-8a4f3d?style=flat-square&logo=scala&logoColor=white" alt="scala"/>
-      <img src="https://img.shields.io/badge/Spark-8a4f3d?style=flat-square&logo=apachespark&logoColor=white" alt="spark"/>
-      <img src="https://img.shields.io/badge/Kafka-2f5d6b?style=flat-square&logo=apachekafka&logoColor=white" alt="kafka"/>
-      <img src="https://img.shields.io/badge/Elasticsearch-2f5d6b?style=flat-square&logo=elasticsearch&logoColor=white" alt="elasticsearch"/>
-      <img src="https://img.shields.io/badge/Streamlit-8a6f4d?style=flat-square&logo=streamlit&logoColor=white" alt="streamlit"/>
+      <img src="https://img.shields.io/badge/Scala-7a4526?style=flat-square&logo=scala&logoColor=white" alt="scala"/>
+      <img src="https://img.shields.io/badge/Spark-7a4526?style=flat-square&logo=apachespark&logoColor=white" alt="spark"/>
+      <img src="https://img.shields.io/badge/Kafka-5a3a24?style=flat-square&logo=apachekafka&logoColor=white" alt="kafka"/>
+      <img src="https://img.shields.io/badge/Elasticsearch-5a3a24?style=flat-square&logo=elasticsearch&logoColor=white" alt="elasticsearch"/>
+      <img src="https://img.shields.io/badge/Streamlit-8a5a33?style=flat-square&logo=streamlit&logoColor=white" alt="streamlit"/>
     </td>
   </tr>
 </table>
@@ -63,16 +63,16 @@
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,scala&theme=dark" alt="AI and data tools"/>
 <br/>
-<img src="https://img.shields.io/badge/Ollama-162a3a?style=for-the-badge&logo=ollama&logoColor=7fb7c9" alt="ollama"/>
-<img src="https://img.shields.io/badge/RAG-2f5d6b?style=for-the-badge&logo=databricks&logoColor=white" alt="rag"/>
-<img src="https://img.shields.io/badge/LoRA-8a6f4d?style=for-the-badge&logo=huggingface&logoColor=white" alt="lora"/>
-<img src="https://img.shields.io/badge/Pandas-2f5d6b?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
-<img src="https://img.shields.io/badge/NumPy-41576b?style=for-the-badge&logo=numpy&logoColor=white" alt="numpy"/>
-<img src="https://img.shields.io/badge/Jupyter-8a6f4d?style=for-the-badge&logo=jupyter&logoColor=white" alt="jupyter"/>
-<img src="https://img.shields.io/badge/Apache%20Spark-8a4f3d?style=for-the-badge&logo=apachespark&logoColor=white" alt="spark"/>
-<img src="https://img.shields.io/badge/Kafka-2f5d6b?style=for-the-badge&logo=apachekafka&logoColor=white" alt="kafka"/>
-<img src="https://img.shields.io/badge/Elasticsearch-41576b?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="elasticsearch"/>
-<img src="https://img.shields.io/badge/Streamlit-8a4f3d?style=for-the-badge&logo=streamlit&logoColor=white" alt="streamlit"/>
+<img src="https://img.shields.io/badge/Ollama-2a1a10?style=for-the-badge&logo=ollama&logoColor=e2b37e" alt="ollama"/>
+<img src="https://img.shields.io/badge/RAG-5a3a24?style=for-the-badge&logo=databricks&logoColor=white" alt="rag"/>
+<img src="https://img.shields.io/badge/LoRA-8a5a33?style=for-the-badge&logo=huggingface&logoColor=white" alt="lora"/>
+<img src="https://img.shields.io/badge/Pandas-5a3a24?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+<img src="https://img.shields.io/badge/NumPy-35231a?style=for-the-badge&logo=numpy&logoColor=white" alt="numpy"/>
+<img src="https://img.shields.io/badge/Jupyter-8a5a33?style=for-the-badge&logo=jupyter&logoColor=white" alt="jupyter"/>
+<img src="https://img.shields.io/badge/Apache%20Spark-7a4526?style=for-the-badge&logo=apachespark&logoColor=white" alt="spark"/>
+<img src="https://img.shields.io/badge/Kafka-5a3a24?style=for-the-badge&logo=apachekafka&logoColor=white" alt="kafka"/>
+<img src="https://img.shields.io/badge/Elasticsearch-35231a?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="elasticsearch"/>
+<img src="https://img.shields.io/badge/Streamlit-7a4526?style=for-the-badge&logo=streamlit&logoColor=white" alt="streamlit"/>
 
 **Web**
 
@@ -80,7 +80,7 @@
 
 **GIS**
 
-<img src="https://img.shields.io/badge/PostGIS-2f5d6b?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgis"/>
+<img src="https://img.shields.io/badge/PostGIS-5a3a24?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgis"/>
 <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="qgis"/>
 
 **Tools**
@@ -118,7 +118,7 @@
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail"/>
   </a>
   <a href="mailto:s12324208@stu.najah.edu" target="_blank">
-    <img src="https://img.shields.io/badge/Najah%20Email-2F5D6B?style=for-the-badge&logo=minutemailer&logoColor=white" alt="university email"/>
+    <img src="https://img.shields.io/badge/Najah%20Email-5A3A24?style=for-the-badge&logo=minutemailer&logoColor=white" alt="university email"/>
   </a>
 </div>
 
