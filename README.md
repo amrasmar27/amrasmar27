@@ -61,18 +61,22 @@
 
 **AI & NLP**
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow&theme=dark" alt="AI tools"/>
-<br/>
+<img src="https://api.iconify.design/simple-icons/python.svg?color=%23e2b37e&height=48" height="48" title="Python" alt="Python"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/pytorch.svg?color=%23ee7a5a&height=48" height="48" title="PyTorch" alt="PyTorch"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/tensorflow.svg?color=%23ff8f00&height=48" height="48" title="TensorFlow" alt="TensorFlow"/>
+&nbsp;&nbsp;
 <img src="https://api.iconify.design/simple-icons/ollama.svg?color=%23e2b37e&height=48" height="48" title="Ollama" alt="Ollama"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/mdi/database-search.svg?color=%23e2b37e&height=48" height="48" title="RAG (Retrieval-Augmented Generation)" alt="RAG (Retrieval-Augmented Generation)"/>
+<img src="https://api.iconify.design/simple-icons/mdi/database-search.svg?color=%23e2b37e&height=48" height="48" title="RAG (Retrieval-Augmented Generation)" alt="RAG (Retrieval-Augmented Generation)"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/mdi/layers-triple.svg?color=%23e2b37e&height=48" height="48" title="LoRA (Low-Rank Adaptation)" alt="LoRA (Low-Rank Adaptation)"/>
+<img src="https://api.iconify.design/simple-icons/mdi/layers-triple.svg?color=%23e2b37e&height=48" height="48" title="LoRA (Low-Rank Adaptation)" alt="LoRA (Low-Rank Adaptation)"/>
 
 **Data & Big Data**
 
-<img src="https://skillicons.dev/icons?i=scala&theme=dark" alt="Scala"/>
-<br/>
+<img src="https://api.iconify.design/simple-icons/scala.svg?color=%23e05d5d&height=48" height="48" title="Scala" alt="Scala"/>
+&nbsp;&nbsp;
 <img src="https://api.iconify.design/simple-icons/pandas.svg?color=%23d6b48c&height=48" height="48" title="Pandas" alt="Pandas"/>
 &nbsp;&nbsp;
 <img src="https://api.iconify.design/simple-icons/numpy.svg?color=%238fb8e8&height=48" height="48" title="NumPy" alt="NumPy"/>
@@ -89,7 +93,15 @@
 
 **Web**
 
-<img src="https://skillicons.dev/icons?i=react,ts,nodejs,html,css&theme=dark" alt="web tools"/>
+<img src="https://api.iconify.design/simple-icons/react.svg?color=%2361dafb&height=48" height="48" title="React" alt="React"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/typescript.svg?color=%235aa9e6&height=48" height="48" title="TypeScript" alt="TypeScript"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/nodedotjs.svg?color=%237fbf6a&height=48" height="48" title="Node.js" alt="Node.js"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/html5.svg?color=%23e8744f&height=48" height="48" title="HTML" alt="HTML"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/css3.svg?color=%236ea8ff&height=48" height="48" title="CSS" alt="CSS"/>
 
 **GIS**
 
@@ -99,7 +111,17 @@
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash,npm&theme=dark" alt="tools"/>
+<img src="https://api.iconify.design/simple-icons/git.svg?color=%23f08a6a&height=48" height="48" title="Git" alt="Git"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/github.svg?color=%23f2e6d6&height=48" height="48" title="GitHub" alt="GitHub"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/visualstudiocode.svg?color=%235aa9e6&height=48" height="48" title="VS Code" alt="VS Code"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/linux.svg?color=%23e8c65a&height=48" height="48" title="Linux" alt="Linux"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/gnubash.svg?color=%237fbf6a&height=48" height="48" title="Bash" alt="Bash"/>
+&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/npm.svg?color=%23e06c6c&height=48" height="48" title="npm" alt="npm"/>
 
 </div>
 
