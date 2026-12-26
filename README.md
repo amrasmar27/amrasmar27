@@ -91,7 +91,7 @@
 
 <br/>
 
-## 📈 GitHub in Numbers
+## 📈 Activity & Stats
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amrasmar27&theme=github_dark" width="100%" alt="profile details"/>
