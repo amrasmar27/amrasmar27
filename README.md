@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=A8A29E&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Amr+%E2%80%94+CS+senior+at+An-Najah;I+build+AI+tools+with+LLMs+and+RAG;I+turn+open+data+into+maps+and+answers;Chess+player%2C+gamer%2C+always+learning" alt="intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=A8A29E&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Amr+%E2%80%94+CS+senior+at+An-Najah;I+build+AI+tools+with+LLMs+and+RAG;I+turn+open+data+into+maps+and+answers;Always+learning%2C+always+building" alt="intro"/>
 </div>
 
 <div align="center">
@@ -30,7 +30,6 @@
 - 🎓 **Fourth-year Computer Science** student at **An-Najah National University**, Palestine
 - 🧠 I work on **applied AI**: LLM applications, retrieval-augmented generation, and zero-shot/fine-tuned NLP models
 - 🗺️ I also do **spatial data analysis** with QGIS and Python, on open datasets like OpenStreetMap and PCBS
-- ♟️ Outside code: **chess** and **gaming**
 - 📫 Best way to reach me is **LinkedIn** (below)
 
 <br/>
