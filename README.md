@@ -69,9 +69,9 @@
 &nbsp;&nbsp;
 <img src="https://api.iconify.design/simple-icons/ollama.svg?color=%23e2b37e&height=48" height="48" title="Ollama" alt="Ollama"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/mdi/database-search.svg?color=%23e2b37e&height=48" height="48" title="RAG (Retrieval-Augmented Generation)" alt="RAG (Retrieval-Augmented Generation)"/>
+<img src="https://api.iconify.design/mdi/database-search.svg?color=%23e2b37e&height=48" height="48" title="RAG (Retrieval-Augmented Generation)" alt="RAG (Retrieval-Augmented Generation)"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/mdi/layers-triple.svg?color=%23e2b37e&height=48" height="48" title="LoRA (Low-Rank Adaptation)" alt="LoRA (Low-Rank Adaptation)"/>
+<img src="https://api.iconify.design/mdi/layers-triple.svg?color=%23e2b37e&height=48" height="48" title="LoRA (Low-Rank Adaptation)" alt="LoRA (Low-Rank Adaptation)"/>
 
 **Data & Big Data**
 
