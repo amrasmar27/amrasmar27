@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/amrasmar27/amrasmar27/main/assets/banner.jpg" width="100%" alt="Amr Asmar banner"/>
+  <img src="https://raw.githubusercontent.com/amrasmar27/amrasmar27/main/assets/banner-dark.jpg?v=3" width="100%" alt="Amr Asmar banner"/>
 </div>
 
 <div align="center">
@@ -59,13 +59,18 @@
 
 <div align="center">
 
-**AI & Data**
+**AI & NLP**
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,scala&theme=dark" alt="AI and data tools"/>
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow&theme=dark" alt="AI tools"/>
 <br/>
 <img src="https://img.shields.io/badge/Ollama-2a1a10?style=for-the-badge&logo=ollama&logoColor=e2b37e" alt="ollama"/>
 <img src="https://img.shields.io/badge/RAG-5a3a24?style=for-the-badge&logo=databricks&logoColor=white" alt="rag"/>
 <img src="https://img.shields.io/badge/LoRA-8a5a33?style=for-the-badge&logo=huggingface&logoColor=white" alt="lora"/>
+
+**Data & Big Data**
+
+<img src="https://skillicons.dev/icons?i=scala&theme=dark" alt="scala"/>
+<br/>
 <img src="https://img.shields.io/badge/Pandas-5a3a24?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
 <img src="https://img.shields.io/badge/NumPy-35231a?style=for-the-badge&logo=numpy&logoColor=white" alt="numpy"/>
 <img src="https://img.shields.io/badge/Jupyter-8a5a33?style=for-the-badge&logo=jupyter&logoColor=white" alt="jupyter"/>
@@ -114,10 +119,10 @@
   <a href="https://www.linkedin.com/in/amrasmar" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/>
   </a>
-  <a href="mailto:amerasmar42@gmail.com" target="_blank">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amerasmar42@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail"/>
   </a>
-  <a href="mailto:s12324208@stu.najah.edu" target="_blank">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=s12324208@stu.najah.edu" target="_blank">
     <img src="https://img.shields.io/badge/Najah%20Email-5A3A24?style=for-the-badge&logo=minutemailer&logoColor=white" alt="university email"/>
   </a>
 </div>
