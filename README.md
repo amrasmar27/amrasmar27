@@ -33,10 +33,13 @@
       <img src="https://img.shields.io/badge/LoRA-8a6f4d?style=flat-square&logo=databricks&logoColor=white" alt="lora"/>
     </td>
     <td width="33%" valign="top">
-      <h3>📚 <a href="https://github.com/amrasmar27/academic-research-intelligence-platform">Academic Research Intelligence</a></h3>
-      <p>A platform for academic research intelligence, built step by step through pull requests.</p>
-      <img src="https://img.shields.io/badge/TypeScript-41576b?style=flat-square&logo=typescript&logoColor=white" alt="typescript"/>
-      <img src="https://img.shields.io/badge/Node.js-41576b?style=flat-square&logo=nodedotjs&logoColor=white" alt="nodejs"/>
+      <h3>📚 <a href="https://github.com/amrasmar27/academic-research-intelligence-platform">ArXivPulse — Research Intelligence</a></h3>
+      <p>Big data and information retrieval platform over 3.2M arXiv papers: Spark analytics, Kafka streaming, Elasticsearch BM25 search, similar-paper discovery (MinHash + LSH) and a Streamlit dashboard.</p>
+      <img src="https://img.shields.io/badge/Scala-8a4f3d?style=flat-square&logo=scala&logoColor=white" alt="scala"/>
+      <img src="https://img.shields.io/badge/Spark-8a4f3d?style=flat-square&logo=apachespark&logoColor=white" alt="spark"/>
+      <img src="https://img.shields.io/badge/Kafka-2f5d6b?style=flat-square&logo=apachekafka&logoColor=white" alt="kafka"/>
+      <img src="https://img.shields.io/badge/Elasticsearch-2f5d6b?style=flat-square&logo=elasticsearch&logoColor=white" alt="elasticsearch"/>
+      <img src="https://img.shields.io/badge/Streamlit-8a6f4d?style=flat-square&logo=streamlit&logoColor=white" alt="streamlit"/>
     </td>
   </tr>
 </table>
