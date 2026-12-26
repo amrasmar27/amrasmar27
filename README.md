@@ -114,8 +114,11 @@
   <a href="https://www.linkedin.com/in/amrasmar" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/>
   </a>
+  <a href="mailto:amerasmar42@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail"/>
+  </a>
   <a href="mailto:s12324208@stu.najah.edu" target="_blank">
-    <img src="https://img.shields.io/badge/Najah%20Email-8B5E3C?style=for-the-badge&logo=minutemailer&logoColor=white" alt="email"/>
+    <img src="https://img.shields.io/badge/Najah%20Email-2F5D6B?style=for-the-badge&logo=minutemailer&logoColor=white" alt="university email"/>
   </a>
 </div>
 
