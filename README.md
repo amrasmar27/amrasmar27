@@ -59,22 +59,31 @@
 
 <div align="center">
 
-**AI & NLP**
+**AI & Data**
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv&theme=dark" alt="AI tools"/>
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,scala&theme=dark" alt="AI and data tools"/>
 <br/>
-<img src="https://img.shields.io/badge/Ollama-1C1917?style=for-the-badge&logo=ollama&logoColor=D6B48C" alt="ollama"/>
-<img src="https://img.shields.io/badge/RAG-57534E?style=for-the-badge&logo=databricks&logoColor=white" alt="rag"/>
-<img src="https://img.shields.io/badge/LoRA-8B5E3C?style=for-the-badge&logo=huggingface&logoColor=white" alt="lora"/>
+<img src="https://img.shields.io/badge/Ollama-162a3a?style=for-the-badge&logo=ollama&logoColor=7fb7c9" alt="ollama"/>
+<img src="https://img.shields.io/badge/RAG-2f5d6b?style=for-the-badge&logo=databricks&logoColor=white" alt="rag"/>
+<img src="https://img.shields.io/badge/LoRA-8a6f4d?style=for-the-badge&logo=huggingface&logoColor=white" alt="lora"/>
+<img src="https://img.shields.io/badge/Pandas-2f5d6b?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+<img src="https://img.shields.io/badge/NumPy-41576b?style=for-the-badge&logo=numpy&logoColor=white" alt="numpy"/>
+<img src="https://img.shields.io/badge/Jupyter-8a6f4d?style=for-the-badge&logo=jupyter&logoColor=white" alt="jupyter"/>
+<img src="https://img.shields.io/badge/Apache%20Spark-8a4f3d?style=for-the-badge&logo=apachespark&logoColor=white" alt="spark"/>
+<img src="https://img.shields.io/badge/Kafka-2f5d6b?style=for-the-badge&logo=apachekafka&logoColor=white" alt="kafka"/>
+<img src="https://img.shields.io/badge/Elasticsearch-41576b?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="elasticsearch"/>
+<img src="https://img.shields.io/badge/Streamlit-8a4f3d?style=for-the-badge&logo=streamlit&logoColor=white" alt="streamlit"/>
 
-**Web & GIS**
+**Web**
 
-<img src="https://skillicons.dev/icons?i=react,javascript,typescript,nodejs,html,css&theme=dark" alt="web tools"/>
-<br/>
+<img src="https://skillicons.dev/icons?i=react,ts,nodejs,html,css&theme=dark" alt="web tools"/>
+
+**GIS**
+
+<img src="https://img.shields.io/badge/PostGIS-2f5d6b?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgis"/>
 <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="qgis"/>
-<img src="https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgis"/>
 
-**Everyday tools**
+**Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash,npm&theme=dark" alt="tools"/>
 
