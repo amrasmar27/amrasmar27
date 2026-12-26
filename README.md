@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/amrasmar27/amrasmar27/main/assets/banner-big.jpg?v=9" width="100%" alt="Amr Asmar banner"/>
+  <img src="https://raw.githubusercontent.com/amrasmar27/amrasmar27/main/assets/banner-black.jpg?v=10" width="100%" alt="Amr Asmar banner"/>
 </div>
 
 <div align="center">
