@@ -63,29 +63,29 @@
 
 <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow&theme=dark" alt="AI tools"/>
 <br/>
-<img src="https://api.iconify.design/simple-icons/ollama.svg?color=%23e2b37e" height="52" title="Ollama" alt="Ollama"/>
+<img src="https://api.iconify.design/simple-icons/ollama.svg?color=%23e2b37e&height=52" height="52" title="Ollama" alt="Ollama"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/mdi/database-search.svg?color=%23e2b37e" height="52" title="RAG (Retrieval-Augmented Generation)" alt="RAG (Retrieval-Augmented Generation)"/>
+<img src="https://api.iconify.design/mdi/database-search.svg?color=%23e2b37e&height=52" height="52" title="RAG (Retrieval-Augmented Generation)" alt="RAG (Retrieval-Augmented Generation)"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/mdi/layers-triple.svg?color=%23e2b37e" height="52" title="LoRA (Low-Rank Adaptation)" alt="LoRA (Low-Rank Adaptation)"/>
+<img src="https://api.iconify.design/mdi/layers-triple.svg?color=%23e2b37e&height=52" height="52" title="LoRA (Low-Rank Adaptation)" alt="LoRA (Low-Rank Adaptation)"/>
 
 **Data & Big Data**
 
 <img src="https://skillicons.dev/icons?i=scala&theme=dark" alt="Scala"/>
 <br/>
-<img src="https://api.iconify.design/logos/pandas.svg" height="52" title="Pandas" alt="Pandas"/>
+<img src="https://api.iconify.design/simple-icons/pandas.svg?color=%23e2b37e&height=52" height="52" title="Pandas" alt="Pandas"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/logos/numpy.svg" height="52" title="NumPy" alt="NumPy"/>
+<img src="https://api.iconify.design/logos/numpy.svg?height=52" height="52" title="NumPy" alt="NumPy"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/logos/jupyter.svg" height="52" title="Jupyter" alt="Jupyter"/>
+<img src="https://api.iconify.design/logos/jupyter.svg?height=52" height="52" title="Jupyter" alt="Jupyter"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/apachespark.svg?color=%23E25A1C" height="52" title="Apache Spark" alt="Apache Spark"/>
+<img src="https://api.iconify.design/simple-icons/apachespark.svg?color=%23E25A1C&height=52" height="52" title="Apache Spark" alt="Apache Spark"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/apachekafka.svg?color=%23e2b37e" height="52" title="Apache Kafka" alt="Apache Kafka"/>
+<img src="https://api.iconify.design/simple-icons/apachekafka.svg?color=%23e2b37e&height=52" height="52" title="Apache Kafka" alt="Apache Kafka"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/logos/elasticsearch.svg" height="52" title="Elasticsearch" alt="Elasticsearch"/>
+<img src="https://api.iconify.design/logos/elasticsearch.svg?height=52" height="52" title="Elasticsearch" alt="Elasticsearch"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/logos/streamlit.svg" height="52" title="Streamlit" alt="Streamlit"/>
+<img src="https://api.iconify.design/logos/streamlit.svg?height=52" height="52" title="Streamlit" alt="Streamlit"/>
 
 **Web**
 
@@ -93,9 +93,9 @@
 
 **GIS**
 
-<img src="https://api.iconify.design/logos/postgresql.svg" height="52" title="PostGIS" alt="PostGIS"/>
+<img src="https://api.iconify.design/logos/postgresql.svg?height=52" height="52" title="PostGIS" alt="PostGIS"/>
 &nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/qgis.svg?color=%23589832" height="52" title="QGIS" alt="QGIS"/>
+<img src="https://api.iconify.design/simple-icons/qgis.svg?color=%23589832&height=52" height="52" title="QGIS" alt="QGIS"/>
 
 **Tools**
 
