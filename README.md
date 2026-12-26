@@ -17,11 +17,29 @@
 
 ## 🗂️ Featured Projects
 
-| Project | What it is | Built with |
-|---|---|---|
-| [brain-tumor-mri-classification](https://github.com/amrasmar27/brain-tumor-mri-classification) | Deep learning model that classifies brain MRI images into glioma, meningioma, pituitary tumor or no tumor | Python · Jupyter |
-| [customer-support-reply-evaluator](https://github.com/amrasmar27/customer-support-reply-evaluator) | Evaluates customer support replies with instruction-tuned transformers and LoRA fine-tuning | Python · Transformers · LoRA |
-| [academic-research-intelligence-platform](https://github.com/amrasmar27/academic-research-intelligence-platform) | A platform for academic research intelligence, built through pull requests | TypeScript · Node.js |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🧠 <a href="https://github.com/amrasmar27/brain-tumor-mri-classification">Brain Tumor MRI Classification</a></h3>
+      <p>Deep learning model that sorts brain MRI scans into four classes: glioma, meningioma, pituitary tumor or no tumor.</p>
+      <img src="https://img.shields.io/badge/Python-2f5d6b?style=flat-square&logo=python&logoColor=white" alt="python"/>
+      <img src="https://img.shields.io/badge/Jupyter-4b6474?style=flat-square&logo=jupyter&logoColor=white" alt="jupyter"/>
+    </td>
+    <td width="33%" valign="top">
+      <h3>💬 <a href="https://github.com/amrasmar27/customer-support-reply-evaluator">Support Reply Evaluator</a></h3>
+      <p>Rates customer support replies with instruction-tuned transformers and LoRA fine-tuning.</p>
+      <img src="https://img.shields.io/badge/Python-2f5d6b?style=flat-square&logo=python&logoColor=white" alt="python"/>
+      <img src="https://img.shields.io/badge/Transformers-8a6f4d?style=flat-square&logo=huggingface&logoColor=white" alt="transformers"/>
+      <img src="https://img.shields.io/badge/LoRA-8a6f4d?style=flat-square&logo=databricks&logoColor=white" alt="lora"/>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📚 <a href="https://github.com/amrasmar27/academic-research-intelligence-platform">Academic Research Intelligence</a></h3>
+      <p>A platform for academic research intelligence, built step by step through pull requests.</p>
+      <img src="https://img.shields.io/badge/TypeScript-41576b?style=flat-square&logo=typescript&logoColor=white" alt="typescript"/>
+      <img src="https://img.shields.io/badge/Node.js-41576b?style=flat-square&logo=nodedotjs&logoColor=white" alt="nodejs"/>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
